@@ -1,16 +1,3 @@
-%YAML 1.1
-%TAG !u! tag:unity3d.com,2011:
---- !u!114 &11400000
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 5b9ccb4c0876e9a469efaac5793f2c71, type: 3}
-  m_Name: PhotoAlbum
-  m_EditorClassIdentifier: 
-  photos:
-  - {fileID: 0}
+version https://git-lfs.github.com/spec/v1
+oid sha256:32fdb9780da77e0e7a5f3b7e30ce8f05faf299277202cfd234e8917b68ae4ecf
+size 425
