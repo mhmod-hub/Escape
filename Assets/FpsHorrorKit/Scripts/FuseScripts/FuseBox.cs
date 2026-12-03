@@ -17,7 +17,7 @@ public class FuseBox : MonoBehaviour, IFuseInteractable
     public AudioSource insertFuseSound;
     public AudioSource doorOpenSound;
 
-    private int carriedFuses = 0;
+    private int carriedFuses = 4;
     private int placedFuses = 0;
     private bool isCompleted = false;
 

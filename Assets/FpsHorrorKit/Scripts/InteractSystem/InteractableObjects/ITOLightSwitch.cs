@@ -11,6 +11,11 @@ namespace FpsHorrorKit
         public AudioSource switcherAudioSource;
         public bool lightActiveOnAwake = false;
 
+        [Header("Main Breaker Settings")]
+        public bool isMainPowerBreaker = false;
+        public GameObject flashlightModel;
+        public GameObject flashlightSpotLight;
+
         [Header("Rotation Settings")]
         public float onRotationAngle;
         public float offRotationAngle;
@@ -33,12 +38,18 @@ namespace FpsHorrorKit
             {
                 _light.SetActive(false);
                 lightSwitchButton.localEulerAngles = new Vector3(offRotationAngle, 0, 0);
+
+                if (isMainPowerBreaker)
+                {
+                    if (flashlightModel != null) flashlightModel.SetActive(true);
+                    if (flashlightSpotLight != null) flashlightSpotLight.SetActive(true);
+                }
             }
         }
+
         private void Start()
         {
             isFinished = true;
-            // Store the initial local rotation
             initialRotationX = lightSwitchButton.localEulerAngles.x;
         }
 
@@ -63,22 +74,32 @@ namespace FpsHorrorKit
                 yield return null;
             }
             lightSwitchButton.localEulerAngles = new Vector3(targetRotation, 0, 0);
-            // Finalize the rotation
             isFinished = true;
-            Debug.Log("Light Switcher Rotated");
         }
 
         public void Interact()
         {
             if (!isFinished) return;
+            if (isMainPowerBreaker && _light.activeSelf) return;
 
             _light.SetActive(!_light.activeSelf);
             float targetRotation = _light.activeSelf ? onRotationAngle : offRotationAngle;
             float initialRotation = _light.activeSelf ? offRotationAngle : onRotationAngle;
 
+            if (isMainPowerBreaker && _light.activeSelf)
+            {
+                // تفعيل كل مجموعات اللمبات الفرعية جوه Main_Light غصب عن مفاتيح الأوض
+                foreach (Transform child in _light.GetComponentsInChildren<Transform>(true))
+                {
+                    child.gameObject.SetActive(true);
+                }
+
+                if (flashlightModel != null) flashlightModel.SetActive(false);
+                if (flashlightSpotLight != null) flashlightSpotLight.SetActive(false);
+            }
+
             StartCoroutine(RotateSwitcher(targetRotation, initialRotation));
         }
-
 
         public void Highlight()
         {

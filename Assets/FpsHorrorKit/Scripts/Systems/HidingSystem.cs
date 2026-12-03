@@ -6,6 +6,9 @@ namespace FpsHorrorKit
 
     public class HidingSystem : MonoBehaviour, IInteractable
     {
+        [Header("Door Only Mode")]
+        [SerializeField] private bool justOpenDoor = true;
+
         [Header("Transform References")]
         [SerializeField] private Transform playerTransform;
         [SerializeField] private Transform outPoint;
@@ -13,12 +16,12 @@ namespace FpsHorrorKit
 
         [Header("Door Settings")]
         [SerializeField] private AudioSource doorAudioSource;
-        [SerializeField][Tooltip("Kapının dönme açısı")] private float endRotation;
-        [SerializeField][Tooltip("Bu değişken kamera değişim hızı ile aynı olmalıdır")] private float hidingSpeed = 1f;
-        [SerializeField][Tooltip("Kapının menteşe etrafında dönme hızı")] private float rotationSpeed = 100f;
+        [SerializeField] private float endRotation;
+        [SerializeField] private float hidingSpeed = 1f;
+        [SerializeField] private float rotationSpeed = 100f;
 
         [Header("UI")]
-        [SerializeField] private string interactText = "Hide/Come out [E]";
+        [SerializeField] private string interactText = "Open/Close [E]";
 
         private bool isInteract;
         private FpsController _fpsController;
@@ -35,6 +38,16 @@ namespace FpsHorrorKit
         public void Interact()
         {
             StopAllCoroutines();
+
+            if (justOpenDoor)
+            {
+                PlayDoorAudio();
+                float target = !isInteract ? endRotation : startRotation;
+                StartCoroutine(RotateDoor(transform.localEulerAngles.y, target));
+                isInteract = !isInteract;
+                return;
+            }
+
             if (!isInteract)
             {
                 StartCoroutine(HandleInteraction(hidingSpeed, Hiding, hidingPoint));
@@ -70,21 +83,20 @@ namespace FpsHorrorKit
         {
             interactionAction();
             StartCoroutine(OpenDoor(startRotation, endRotation));
-
             yield return new WaitForSeconds(delay);
         }
 
         private IEnumerator MovePlayerSmoothly(Transform targetTransform, float duration)
         {
             Vector3 startPosition = playerTransform.position;
-            Quaternion startRotation = playerTransform.rotation;
+            Quaternion startRot = playerTransform.rotation;
             float elapsedTime = 0f;
 
             while (elapsedTime < duration)
             {
                 float t = elapsedTime / duration;
                 playerTransform.position = Vector3.Lerp(startPosition, targetTransform.position, t);
-                playerTransform.rotation = Quaternion.Slerp(startRotation, targetTransform.rotation, t);
+                playerTransform.rotation = Quaternion.Slerp(startRot, targetTransform.rotation, t);
 
                 elapsedTime += Time.deltaTime;
                 yield return null;
@@ -122,18 +134,12 @@ namespace FpsHorrorKit
 
         private void EnableCollider()
         {
-            if (_collider != null)
-            {
-                _collider.enabled = true;
-            }
+            if (_collider != null) _collider.enabled = true;
         }
 
         private void DisableCollider()
         {
-            if (_collider != null)
-            {
-                _collider.enabled = false;
-            }
+            if (_collider != null) _collider.enabled = false;
         }
 
         public void HoldInteract() { }
