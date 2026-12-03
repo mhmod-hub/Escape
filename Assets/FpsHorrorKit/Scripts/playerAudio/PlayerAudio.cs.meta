@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 59e4067c66bed9b4a868dbc683c7ef7f
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - source: {instanceID: 0}
+  - walkClip: {fileID: 8300000, guid: 988c4b2431784d545ba3a99a1eb4189c, type: 3}
+  - jumpClip: {fileID: 8300000, guid: 58c105667e096e9458d9955a4858ce4f, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

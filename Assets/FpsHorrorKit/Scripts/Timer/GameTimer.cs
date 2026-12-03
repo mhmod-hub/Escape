@@ -17,6 +17,7 @@ public class GameTimer : MonoBehaviour
 
     void Start()
     {
+        AudioListener.pause = false;
         Time.timeScale = 1f;
         timeLeft = totalTime;
         running = true;
@@ -53,6 +54,7 @@ public class GameTimer : MonoBehaviour
         Time.timeScale = 0f;               // يوقف اللعبة
         Cursor.lockState = CursorLockMode.None; // عشان تقدر تدوس على الزرار
         Cursor.visible = true;
+        AudioListener.pause = true;
     }
 
     // لما اللاعب يهرب، استدعيها من أي سكريبت: FindFirstObjectByType<GameTimer>().StopTimer();
@@ -63,12 +65,14 @@ public class GameTimer : MonoBehaviour
 
     public void RestartGame()
     {
+        AudioListener.pause = false;
         Time.timeScale = 1f;
         SceneManager.LoadScene(SceneManager.GetActiveScene().name);
     }
 
     public void GoToMainMenu()
     {
+        AudioListener.pause = false;
         Time.timeScale = 1f;
         SceneManager.LoadScene(mainMenuSceneName);
     }
