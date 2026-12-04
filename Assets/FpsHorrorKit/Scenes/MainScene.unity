@@ -5504,6 +5504,11 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 1683189347562383599, guid: ff5caca37e2ec244786caed5adb53dd0, type: 3}
   m_PrefabInstance: {fileID: 200058960}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &200398544 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 7214766888603538905, guid: aa570ccf2b4cb1e448feba4aecbf4d5d, type: 3}
+  m_PrefabInstance: {fileID: 1193065456}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &205054522
 GameObject:
   m_ObjectHideFlags: 0
@@ -8444,6 +8449,8 @@ GameObject:
   - component: {fileID: 346853718}
   - component: {fileID: 346853720}
   - component: {fileID: 346853719}
+  - component: {fileID: 346853722}
+  - component: {fileID: 346853721}
   m_Layer: 0
   m_Name: plank_02 (1)
   m_TagString: Untagged
@@ -8523,6 +8530,42 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 346853717}
   m_Mesh: {fileID: -4315094599021705098, guid: 47721f1e3dee15b4cb99f6b2f33716a8, type: 3}
+--- !u!114 &346853721
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 346853717}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 21491293a43172e45b6b9b804391895a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BarricadePlank
+  barricadeController: {fileID: 991606396}
+  withCrowbarPrompt: '[E] Remove Plank'
+  noCrowbarPrompt: Requires Crowbar
+--- !u!65 &346853722
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 346853717}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 0.009999768, y: 0.015393255, z: 0.010315896}
+  m_Center: {x: 0.0000000640462, y: 0.0026968664, z: -0.0001331222}
 --- !u!1001 &349937480
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -12375,6 +12418,17 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 1683189347562383599, guid: ff5caca37e2ec244786caed5adb53dd0, type: 3}
   m_PrefabInstance: {fileID: 495610662}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &495983988 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 4584004032838334049, guid: aa570ccf2b4cb1e448feba4aecbf4d5d, type: 3}
+  m_PrefabInstance: {fileID: 1193065456}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 0
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b895553cef17b224a80e38b8eb04a373, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!4 &502531954 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 1683189347562383599, guid: ff5caca37e2ec244786caed5adb53dd0, type: 3}
@@ -25065,13 +25119,60 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: -8679921383154817045, guid: 47721f1e3dee15b4cb99f6b2f33716a8, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1800940396}
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 5424796288920812866, guid: 47721f1e3dee15b4cb99f6b2f33716a8, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 967136203}
+    - targetCorrespondingSourceObject: {fileID: 5424796288920812866, guid: 47721f1e3dee15b4cb99f6b2f33716a8, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 967136202}
   m_SourcePrefab: {fileID: 100100000, guid: 47721f1e3dee15b4cb99f6b2f33716a8, type: 3}
 --- !u!4 &967136200 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 47721f1e3dee15b4cb99f6b2f33716a8, type: 3}
   m_PrefabInstance: {fileID: 967136199}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &967136201 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 5424796288920812866, guid: 47721f1e3dee15b4cb99f6b2f33716a8, type: 3}
+  m_PrefabInstance: {fileID: 967136199}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &967136202
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 967136201}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 21491293a43172e45b6b9b804391895a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BarricadePlank
+  barricadeController: {fileID: 991606396}
+  withCrowbarPrompt: '[E] Remove Plank'
+  noCrowbarPrompt: Requires Crowbar
+--- !u!65 &967136203
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 967136201}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 0.009999766, y: 0.0076376568, z: 0.010315896}
+  m_Center: {x: 0.000000086412825, y: -0.001181168, z: -0.00013312219}
 --- !u!1001 &968817493
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -25610,16 +25711,59 @@ PrefabInstance:
       propertyPath: m_Name
       value: Glass_Door_7
       objectReference: {fileID: 0}
+    - target: {fileID: 5526648537472109251, guid: b3535db47e21d31488020a22fed2ba2e, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 6769833883718747020, guid: b3535db47e21d31488020a22fed2ba2e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 991606396}
   m_SourcePrefab: {fileID: 100100000, guid: b3535db47e21d31488020a22fed2ba2e, type: 3}
 --- !u!4 &991606393 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 1136713051790605096, guid: b3535db47e21d31488020a22fed2ba2e, type: 3}
   m_PrefabInstance: {fileID: 991606392}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &991606394 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 5526648537472109251, guid: b3535db47e21d31488020a22fed2ba2e, type: 3}
+  m_PrefabInstance: {fileID: 991606392}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 991606395}
+  m_Enabled: 0
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ef7209ef95fadef419ab8bbd67a7d9d5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+--- !u!1 &991606395 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 6769833883718747020, guid: b3535db47e21d31488020a22fed2ba2e, type: 3}
+  m_PrefabInstance: {fileID: 991606392}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &991606396
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 991606395}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: de6e9d56d1e188f469c7e8098159b6e9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BarricadeDoorController
+  crowbarInHand: {fileID: 1035315876}
+  totalPlanks: 3
+  dragDoorScript: {fileID: 991606394}
+  doorRigidbody: {fileID: 0}
+  pryPlankSound: {fileID: 0}
+  onAllPlanksRemoved:
+    m_PersistentCalls:
+      m_Calls: []
 --- !u!4 &994342885 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 1683189347562383599, guid: ff5caca37e2ec244786caed5adb53dd0, type: 3}
@@ -30328,6 +30472,10 @@ PrefabInstance:
     m_TransformParent: {fileID: 69307569}
     m_Modifications:
     - target: {fileID: 4584004032838334049, guid: aa570ccf2b4cb1e448feba4aecbf4d5d, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4584004032838334049, guid: aa570ccf2b4cb1e448feba4aecbf4d5d, type: 3}
       propertyPath: doorAudioSource
       value: 
       objectReference: {fileID: 0}
@@ -30378,13 +30526,29 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 7214766888603538905, guid: aa570ccf2b4cb1e448feba4aecbf4d5d, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1193065458}
   m_SourcePrefab: {fileID: 100100000, guid: aa570ccf2b4cb1e448feba4aecbf4d5d, type: 3}
 --- !u!4 &1193065457 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 7931407178249089454, guid: aa570ccf2b4cb1e448feba4aecbf4d5d, type: 3}
   m_PrefabInstance: {fileID: 1193065456}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &1193065458
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 200398544}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 74770cb9f63392a418e1ac18246b86c7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LockedDoorPrompt
+  lockedMessage: Locked (Requires Key)
 --- !u!1001 &1198319131
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -46933,6 +47097,8 @@ GameObject:
   - component: {fileID: 1800940396}
   - component: {fileID: 1800940398}
   - component: {fileID: 1800940397}
+  - component: {fileID: 1800940400}
+  - component: {fileID: 1800940399}
   m_Layer: 0
   m_Name: plank_02 (2)
   m_TagString: Untagged
@@ -47012,6 +47178,42 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1800940395}
   m_Mesh: {fileID: -4315094599021705098, guid: 47721f1e3dee15b4cb99f6b2f33716a8, type: 3}
+--- !u!114 &1800940399
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1800940395}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 21491293a43172e45b6b9b804391895a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BarricadePlank
+  barricadeController: {fileID: 991606396}
+  withCrowbarPrompt: '[E] Remove Plank'
+  noCrowbarPrompt: Requires Crowbar
+--- !u!65 &1800940400
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1800940395}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 0.009999766, y: 0.013729449, z: 0.010315896}
+  m_Center: {x: 0.000000056422667, y: 0.0018647236, z: -0.00013312219}
 --- !u!1001 &1801266057
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -51865,6 +52067,123 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 1683189347562383599, guid: ff5caca37e2ec244786caed5adb53dd0, type: 3}
   m_PrefabInstance: {fileID: 1969097895}
   m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1970601989
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: e2fb7224c1f907a42a316d2ce2d3d22d, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 2.5
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: e2fb7224c1f907a42a316d2ce2d3d22d, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 2.5
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: e2fb7224c1f907a42a316d2ce2d3d22d, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 2.5
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: e2fb7224c1f907a42a316d2ce2d3d22d, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -6.6639
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: e2fb7224c1f907a42a316d2ce2d3d22d, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -2.9803
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: e2fb7224c1f907a42a316d2ce2d3d22d, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -13.311
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: e2fb7224c1f907a42a316d2ce2d3d22d, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.6957058
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: e2fb7224c1f907a42a316d2ce2d3d22d, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: e2fb7224c1f907a42a316d2ce2d3d22d, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: e2fb7224c1f907a42a316d2ce2d3d22d, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0.71832687
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: e2fb7224c1f907a42a316d2ce2d3d22d, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: e2fb7224c1f907a42a316d2ce2d3d22d, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: e2fb7224c1f907a42a316d2ce2d3d22d, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: -91.833
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: e2fb7224c1f907a42a316d2ce2d3d22d, type: 3}
+      propertyPath: m_Name
+      value: key
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: e2fb7224c1f907a42a316d2ce2d3d22d, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1970601991}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: e2fb7224c1f907a42a316d2ce2d3d22d, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1970601992}
+  m_SourcePrefab: {fileID: 100100000, guid: e2fb7224c1f907a42a316d2ce2d3d22d, type: 3}
+--- !u!1 &1970601990 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: e2fb7224c1f907a42a316d2ce2d3d22d, type: 3}
+  m_PrefabInstance: {fileID: 1970601989}
+  m_PrefabAsset: {fileID: 0}
+--- !u!65 &1970601991
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1970601990}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 0.011953174, y: 0.025992358, z: 0.07020074}
+  m_Center: {x: 0.0015483698, y: 0.040460546, z: 0.0016328872}
+--- !u!114 &1970601992
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1970601990}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 26f3caff4dc2c374b9881427cc2e8dc8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::KeyPickup
+  doorSystemScript: {fileID: 495983988}
+  lockedPromptScript: {fileID: 0}
+  promptText: '[E] Pick up Key'
+  pickupSound: {fileID: 0}
 --- !u!4 &1973037605 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 1683189347562383599, guid: ff5caca37e2ec244786caed5adb53dd0, type: 3}
@@ -70054,3 +70373,4 @@ SceneRoots:
   - {fileID: 164102829}
   - {fileID: 2022849495}
   - {fileID: 967136199}
+  - {fileID: 1970601989}

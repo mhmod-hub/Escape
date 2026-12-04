@@ -62,6 +62,7 @@ namespace FpsHorrorKit
 
         public void HoldInteract()
         {
+            if (!enabled) return;
             if (colliderDisabledDuringInteraction && _collider != null)
             {
                 _collider.enabled = false;
@@ -94,6 +95,7 @@ namespace FpsHorrorKit
 
         public void Highlight()
         {
+            if (!enabled) return;
             PlayerInteract.Instance.ChangeInteractImage(interactImageUi);
         }
 

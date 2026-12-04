@@ -31,6 +31,7 @@ namespace FpsHorrorKit
 
         public void Interact()
         {
+            if (!enabled) return;
             if (hasKey)
             {
                 isLocked = false;
@@ -52,6 +53,7 @@ namespace FpsHorrorKit
 
         public void Highlight()
         {
+            if (!enabled) return;
             if (hasKey && isLocked)
             {
                 PlayerInteract.Instance.ChangeInteractText(useKeyText);
